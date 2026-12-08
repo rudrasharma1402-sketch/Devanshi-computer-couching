@@ -30,7 +30,8 @@
                     DT
                 </div>
                 <div>
-                    <div class="text-base sm:text-xl font-extrabold text-[#163a6c] leading-tight tracking-tight">DEVANSHI TECH</div>
+                    <div style="font-size: 18px; font-weight: 800; color: #163a6c; line-height: 1.2;">DEVANSHI TECH</div>
+                    
                     <span class="block text-[11px] sm:text-xs text-slate-500 font-medium">Computer Classes | Raebareli</span>
                 </div>
             </a>
