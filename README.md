@@ -121,7 +121,7 @@
                     <div class="bg-[#0f2c59] text-white px-4 py-3">
                         <strong class="block text-sm sm:text-base text-[#fde68a] mb-0.5">Senior Faculty &amp; Director</strong>
                         <p class="text-xs sm:text-sm text-slate-100 leading-snug">
-                            MCA, PGDCA, M.A. (English), B.Ed., CTET<br>
+                            MCA, PGDCA, M.A. (english), B.Ed., CTET<br>
                             20+ Years Experience (incl. 12 Years at St. James')
                         </p>
                     </div>
@@ -158,7 +158,7 @@
                             Score: 100 / 100
                         </span>
                         <p class="text-sm text-slate-600 leading-snug">
-                            <strong>St. Peter's School</strong><br>ICSE / ISC Board
+                            <strong>st.james school & college</strong><br>ICSE / ISC Board
                         </p>
                     </div>
                 </div>
@@ -174,7 +174,7 @@
                             Score: 100 / 100
                         </span>
                         <p class="text-sm text-slate-600 leading-snug">
-                            <strong>St. James' School</strong><br>ICSE / ISC Board
+                            <strong> st Peter's school raebareli</strong><br>ICSE / ISC Board
                         </p>
                     </div>
                 </div>
