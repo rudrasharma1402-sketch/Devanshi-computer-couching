@@ -21,17 +21,17 @@
 </head>
 <body class="antialiased selection:bg-[#1d4ed8] selection:text-white">
 
-    <!-- Header & Navigation -->
+    <!-- Header & Navigation (Compact Mobile Size) -->
     <header class="bg-white sticky top-0 z-50 shadow-sm border-b border-slate-200/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-3.5 flex justify-between items-center">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex justify-between items-center">
             <!-- Brand Logo & Name -->
-            <a href="#home" class="flex items-center gap-3">
-                <div class="w-11 h-11 rounded-lg bg-[#163a6c] text-white flex items-center justify-center font-extrabold text-lg tracking-tight shadow-sm">
+            <a href="#home" class="flex items-center gap-2.5">
+                <div class="w-9 h-9 sm:w-11 sm:h-11 rounded-lg bg-[#163a6c] text-white flex items-center justify-center font-extrabold text-base sm:text-lg tracking-tight shadow-sm shrink-0">
                     DT
                 </div>
                 <div>
-                    <h1 class="text-lg sm:text-xl font-extrabold text-[#163a6c] leading-tight tracking-tight">DEVANSHI TECH</h1>
-                    <span class="block text-xs text-slate-500 font-medium">Computer Classes | Raebareli</span>
+                    <div class="text-base sm:text-xl font-extrabold text-[#163a6c] leading-tight tracking-tight">DEVANSHI TECH</div>
+                    <span class="block text-[11px] sm:text-xs text-slate-500 font-medium">Computer Classes | Raebareli</span>
                 </div>
             </a>
 
@@ -47,7 +47,7 @@
             </nav>
 
             <!-- Mobile Menu Toggle -->
-            <button id="menu-toggle" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-[#163a6c] hover:bg-slate-100">
+            <button id="menu-toggle" aria-label="Toggle Menu" class="md:hidden p-1.5 rounded-lg text-[#163a6c] hover:bg-slate-100">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
                 </svg>
@@ -65,23 +65,23 @@
     </header>
 
     <!-- Hero Banner -->
-    <section id="home" class="hero-bg text-white py-12 sm:py-16 px-4 sm:px-6">
-        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+    <section id="home" class="hero-bg text-white py-10 sm:py-16 px-4 sm:px-6">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             <!-- Left Content -->
-            <div class="lg:col-span-7 space-y-5">
-                <h2 class="text-3xl sm:text-4xl lg:text-[42px] font-extrabold leading-[1.18] tracking-tight">
+            <div class="lg:col-span-7 space-y-4">
+                <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold leading-[1.18] tracking-tight">
                     DEVANSHI TECH<br>COMPUTER CLASSES
-                </h2>
-                <p class="text-lg sm:text-xl text-blue-100 font-medium">
+                </h1>
+                <p class="text-base sm:text-xl text-blue-100 font-medium">
                     Raebareli's Trusted Computer Coaching for ICSE, ISC &amp; Programming
                 </p>
 
-                <div class="inline-block bg-white/15 border border-white/30 text-[#fde68a] px-4 py-1.5 rounded-lg font-semibold text-xs sm:text-sm">
+                <div class="inline-block bg-white/15 border border-white/30 text-[#fde68a] px-3.5 py-1.5 rounded-lg font-semibold text-xs sm:text-sm">
                     20+ Years Teaching Experience | Specializing in Board Exams
                 </div>
 
-                <ul class="space-y-3 text-sm sm:text-base text-blue-50 pt-1">
+                <ul class="space-y-2.5 text-sm sm:text-base text-blue-50 pt-1">
                     <li class="flex items-start gap-2.5">
                         <span class="text-[#fbbf24] font-bold mt-0.5">&#10004;</span>
                         <span><strong>ICSE (Class 10th) &amp; ISC (Class 12th)</strong> Computer Applications &amp; Computer Science</span>
@@ -96,11 +96,11 @@
                     </li>
                 </ul>
 
-                <div class="flex flex-wrap gap-3.5 pt-2">
-                    <a href="#contact" class="bg-[#eab308] hover:bg-[#facc15] text-slate-900 font-bold px-6 py-3 rounded-lg transition shadow-md text-sm sm:text-base">
+                <div class="flex flex-wrap gap-3 pt-2">
+                    <a href="#contact" class="bg-[#eab308] hover:bg-[#facc15] text-slate-900 font-bold px-5 py-2.5 rounded-lg transition shadow-md text-sm sm:text-base">
                         Enroll Now (New Batches Open)
                     </a>
-                    <a href="#courses" class="border-[1.5px] border-white hover:bg-white/15 text-white font-semibold px-6 py-3 rounded-lg transition text-sm sm:text-base">
+                    <a href="#courses" class="border-[1.5px] border-white hover:bg-white/15 text-white font-semibold px-5 py-2.5 rounded-lg transition text-sm sm:text-base">
                         View Syllabus
                     </a>
                 </div>
@@ -108,9 +108,8 @@
 
             <!-- Right Framed Teacher Portrait Card -->
             <div class="lg:col-span-5 flex justify-center">
-                <div class="w-full max-w-[340px] bg-white rounded-xl overflow-hidden shadow-2xl border-[3px] border-white">
-                    <div class="relative bg-slate-200 h-[310px] overflow-hidden">
-                        <!-- Sir's Photo -->
+                <div class="w-full max-w-[320px] bg-white rounded-xl overflow-hidden shadow-2xl border-[3px] border-white">
+                    <div class="relative bg-slate-200 h-[290px] overflow-hidden">
                         <img
                             id="teacher-img"
                             src="1000245890.png"
@@ -118,7 +117,7 @@
                             class="w-full h-full object-cover object-top block"
                         >
                     </div>
-                    <div class="bg-[#0f2c59] text-white px-4 py-3.5">
+                    <div class="bg-[#0f2c59] text-white px-4 py-3">
                         <strong class="block text-sm sm:text-base text-[#fde68a] mb-0.5">Senior Faculty &amp; Director</strong>
                         <p class="text-xs sm:text-sm text-slate-100 leading-snug">
                             MCA, PGDCA, M.A. (English), B.Ed., CTET<br>
@@ -136,7 +135,7 @@
 
         <!-- Section 1: Toppers & Faculty -->
         <section id="toppers">
-            <h2 class="text-2xl font-extrabold text-[#0f2c59] border-l-[5px] border-[#1d4ed8] pl-3 mb-6">
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f2c59] border-l-[5px] border-[#1d4ed8] pl-3 mb-6">
                 Our 100/100 Board Toppers &amp; Faculty
             </h2>
 
@@ -144,8 +143,7 @@
                 
                 <!-- Topper Card 1: Aditya Kumar Shukla -->
                 <div class="bg-white border-[1.5px] border-[#fde68a] rounded-xl p-4 sm:p-5 flex items-center gap-4 shadow-sm">
-                    <div class="w-[88px] h-[105px] rounded-lg overflow-hidden border-2 border-[#1d4ed8] bg-sky-100 shrink-0">
-                        <!-- Student Aditya Kumar Shukla Photo -->
+                    <div class="w-[84px] h-[100px] rounded-lg overflow-hidden border-2 border-[#1d4ed8] bg-sky-100 shrink-0">
                         <img
                             id="aditya-img"
                             src="1000245891.png"
@@ -154,7 +152,7 @@
                         >
                     </div>
                     <div>
-                        <h3 class="text-lg font-bold text-slate-900 leading-snug mb-1">Aditya Kumar Shukla</h3>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-1">Aditya Kumar Shukla</h3>
                         <span class="inline-block bg-[#dcfce7] text-[#166534] font-extrabold text-xs sm:text-sm px-2.5 py-0.5 rounded mb-1.5">
                             Score: 100 / 100
                         </span>
@@ -166,11 +164,11 @@
 
                 <!-- Topper Card 2: Manjari Srivastava -->
                 <div class="bg-white border-[1.5px] border-[#fde68a] rounded-xl p-4 sm:p-5 flex items-center gap-4 shadow-sm">
-                    <div class="w-[88px] h-[105px] rounded-lg bg-[#e0e7ff] text-[#1e3a8a] border-2 border-[#93c5fd] flex items-center justify-center text-2xl font-extrabold shrink-0">
+                    <div class="w-[84px] h-[100px] rounded-lg bg-[#e0e7ff] text-[#1e3a8a] border-2 border-[#93c5fd] flex items-center justify-center text-2xl font-extrabold shrink-0">
                         MS
                     </div>
                     <div>
-                        <h3 class="text-lg font-bold text-slate-900 leading-snug mb-1">Manjari Srivastava</h3>
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900 leading-snug mb-1">Manjari Srivastava</h3>
                         <span class="inline-block bg-[#dcfce7] text-[#166534] font-extrabold text-xs sm:text-sm px-2.5 py-0.5 rounded mb-1.5">
                             Score: 100 / 100
                         </span>
@@ -182,7 +180,7 @@
 
                 <!-- Card 3: Meet Our Expert Faculty -->
                 <div class="bg-white border-[1.5px] border-slate-300 rounded-xl p-5 shadow-sm">
-                    <h3 class="text-lg font-bold text-[#0f2c59] mb-2.5">Meet Our Expert Faculty</h3>
+                    <h3 class="text-base sm:text-lg font-bold text-[#0f2c59] mb-2.5">Meet Our Expert Faculty</h3>
                     <ul class="list-disc pl-5 space-y-1.5 text-sm text-slate-700">
                         <li><strong>Qualifications:</strong> MCA, PGDCA, M.A. (English), B.Ed., CTET Qualified</li>
                         <li><strong>Experience:</strong> 20+ Years Teaching Experience (including 12 Years at St. James')</li>
@@ -195,7 +193,7 @@
 
         <!-- Section 2: Courses & Programming Languages -->
         <section id="courses">
-            <h2 class="text-2xl font-extrabold text-[#0f2c59] border-l-[5px] border-[#1d4ed8] pl-3 mb-6">
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f2c59] border-l-[5px] border-[#1d4ed8] pl-3 mb-6">
                 Courses &amp; Programming Languages
             </h2>
 
@@ -227,17 +225,17 @@
                     <p class="text-sm text-slate-600 mb-4">
                         Step-by-step practical coding from basics to advanced logic building:
                     </p>
-                    <div class="flex flex-wrap gap-2.5">
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">C</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">C++</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">Java</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">Python</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">SQL</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">Oracle</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">Visual Basic (VB)</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">JavaScript</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">HTML</span>
-                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3.5 py-1.5 rounded-lg font-bold text-sm">CSS</span>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">C</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">C++</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">Java</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">Python</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">SQL</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">Oracle</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">Visual Basic (VB)</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">JavaScript</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">HTML</span>
+                        <span class="bg-[#eff6ff] text-[#1e3a8a] border border-[#bfdbfe] px-3 py-1.5 rounded-lg font-bold text-xs sm:text-sm">CSS</span>
                     </div>
                 </div>
 
@@ -246,7 +244,7 @@
 
         <!-- Section 3: Admission & Institute Address -->
         <section id="contact">
-            <h2 class="text-2xl font-extrabold text-[#0f2c59] border-l-[5px] border-[#1d4ed8] pl-3 mb-6">
+            <h2 class="text-xl sm:text-2xl font-extrabold text-[#0f2c59] border-l-[5px] border-[#1d4ed8] pl-3 mb-6">
                 Admission &amp; Institute Address
             </h2>
 
@@ -254,7 +252,7 @@
                 
                 <!-- Institute Details -->
                 <div class="space-y-3 text-slate-700">
-                    <h3 class="text-xl font-bold text-[#0f2c59] mb-2">Visit Our Coaching Center</h3>
+                    <h3 class="text-lg sm:text-xl font-bold text-[#0f2c59] mb-2">Visit Our Coaching Center</h3>
                     <p class="text-sm sm:text-base"><strong>Institute Name:</strong> Devanshi Tech Computer Classes</p>
                     <p class="text-sm sm:text-base"><strong>Address:</strong> Near Gol Chauraha, Manika Talkies, Raebareli (U.P.)</p>
                     <p class="text-sm sm:text-base"><strong>Batches:</strong> Morning &amp; Evening Batches Available</p>
@@ -269,7 +267,7 @@
 
                 <!-- Quick Admission Enquiry Form -->
                 <div>
-                    <h3 class="text-xl font-bold text-[#0f2c59] mb-3">Quick Admission Enquiry</h3>
+                    <h3 class="text-lg sm:text-xl font-bold text-[#0f2c59] mb-3">Quick Admission Enquiry</h3>
                     <form id="enquiry-form" class="space-y-3">
                         <input
                             type="text"
@@ -331,8 +329,4 @@
 
     <!-- Script for Mobile Menu, Form Submission, and Safe Preview Fallback -->
     <script>
-        // Toggle mobile menu
-        const menuToggle = document.getElementById('menu-toggle');
-        const mobileNav = document.getElementById('mobile-nav');
-
-        menuToggle.addEventList
+        const menuToggle = document.ge
